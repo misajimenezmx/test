@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
-           targetNamespace="https://pastes.io/download/addendagaseconomico1xsd"
-           xmlns="https://pastes.io/download/addendagaseconomico1xsd"
+           targetNamespace="https://raw.githubusercontent.com/misajimenezmx/test/refs/heads/master/addenda.xsd"
+           xmlns="https://raw.githubusercontent.com/misajimenezmx/test/refs/heads/master/addenda.xsd"
            elementFormDefault="qualified">
 
   <xs:element name="AddendaGasEconomico">
